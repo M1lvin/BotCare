@@ -1,0 +1,9 @@
+{
+  "name": "aura-ai-root",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix Frontend",
+    "build:frontend": "npm run build --prefix Frontend",
+    "lint:frontend": "npm run lint --prefix Frontend"
+  }
+}
