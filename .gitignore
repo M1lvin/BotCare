@@ -6,6 +6,7 @@ coverage
 .DS_Store
 *.log
 .venv
+.vercel
 venv
 __pycache__
 *.pyc
@@ -16,3 +17,5 @@ Frontend/.next
 Frontend/node_modules
 Backend/db.sqlite3
 Backend/staticfiles
+
+.vercel
